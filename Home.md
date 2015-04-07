@@ -11,9 +11,9 @@ Data Carpentry workshop
 ## <a name="general"></a>General Information 
 
 ### <a name="team"></a>Planning team
-**Host:**
-**Instructors:** Tracy Teal (DC), Someone Else
-**Assistants:** More Folks, And More
+**Host:**  <br>
+**Instructors:** Tracy Teal (DC), Someone Else <br>
+**Assistants:** More Folks, And More <br>
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers.
