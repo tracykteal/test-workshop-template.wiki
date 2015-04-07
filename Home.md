@@ -1,27 +1,40 @@
 Data Carpentry workshop
 
 1. [General Information](general) <br>
-   1.1 [Planning team][team] <br>
-   1.2 [About][about] <br>
-   1.3 [Setup Instructions][setup] <br>
-   1.4 [Workshop Evaluation][evaluation] 
-2. [Agenda][agenda]
-3. [Presentation documents and links][links]
+   1.1 [Planning team](team) <br>
+   1.2 [About](about) <br>
+   1.3 [Setup Instructions](setup]) <br>
+   1.4 [Workshop Evaluation](evaluation) 
+2. [Agenda](agenda)
+3. [Presentation documents and links](links)
 
-## General Information 
+## <a name="general"></a>General Information 
 
-### Planning team
-Tracy
-People
+### <a name="team"></a>Planning team
+**Host:**
+**Instructors:** Tracy Teal (DC), Someone Else
+**Assistants:** More Folks, And More
 
-## About
-we are DC
+### <a name="about"></a>About
+**Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers.
+**Skill Level:** Beginner. Data Carpentry assumes no prior experience. 
+**Where:** Somewhere nice
+**Requirements:** Participants must bring a laptop with a few specific software packages installed. If you will be travelling from out of town, you will need to make your own travel arrangements.
+**Contact:** Please email <a href=mailto:lead-instructor@email.edu>lead-instructor@email.edu</a> for questions and information not covered here.
+Twitter: @datacarpentry
+Tuition for the course is free, but prior registration is required for attending. You can register here.
+[Registration](http://eventbrite.com)
 
-## Software Installation
-you need to install things
+### <a name="setup"></a>Setup and Software Installation
 
-# Another category
 
-# One more
+### <a name="evaluation"></a>Workshop evaluation
 
-# Final one
+## <a name="agenda"></a>Agenda
+
+## <a name="materials"></a>Workshop materials
+**Etherpad:** [Workshop etherpad]()
+
+Links to lessons
+
+## More materials
