@@ -34,7 +34,7 @@ Data Carpentry's teaching is hands-on, so participants are required to bring the
 
 ### <a name="about"></a>About
 **Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
-<br> **Skill Level:** Beginner. Data Carpentry assumes no prior experience. 
+<br> **Skill Level:** Beginner. There are no pre-requisites, and we will assume no prior knowledge about the tools. 
 <br> **Where:** Somewhere nice
 <br> **Requirements:** Participants must bring a laptop with a few specific software packages installed. If you will be travelling from out of town, you will need to make your own travel arrangements.
 <br> **Contact:** Please email <a href=mailto:lead-instructor@email.edu>lead-instructor@email.edu</a> for questions and information not covered here.
