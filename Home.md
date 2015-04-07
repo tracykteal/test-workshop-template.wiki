@@ -1,4 +1,4 @@
-### Data Carpentry Workshop
+## Data Carpentry Workshop
 ### Organized by 
 **Location**
 <br>**Dates**
