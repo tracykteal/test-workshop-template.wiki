@@ -22,8 +22,7 @@ Data Carpentry workshop
 <br> **Requirements:** Participants must bring a laptop with a few specific software packages installed. If you will be travelling from out of town, you will need to make your own travel arrangements.
 <br> **Contact:** Please email <a href=mailto:lead-instructor@email.edu>lead-instructor@email.edu</a> for questions and information not covered here.
 <br> **Twitter:** @datacarpentry
-<br> **Registration:** Prior registration is required for attending this workshop. You can register here.
-<br>[Registration](http://eventbrite.com)
+<br> **Registration:** Prior registration is required for attending this workshop. You can register here: [Registration link](http://eventbrite.com)
 
 ### <a name="setup"></a>Setup and Software Installation
 
