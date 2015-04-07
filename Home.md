@@ -1,9 +1,9 @@
 Data Carpentry workshop
 
-1. [General Information](general)
-   1.1 [Planning team][team]
-   1.2 [About][about]
-   1.3 [Setup Instructions][setup]
+1. [General Information](general) <br>
+   1.1 [Planning team][team] <br>
+   1.2 [About][about] <br>
+   1.3 [Setup Instructions][setup] <br>
    1.4 [Workshop Evaluation][evaluation] 
 2. [Agenda][agenda]
 3. [Presentation documents and links][links]
