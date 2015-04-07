@@ -1,8 +1,8 @@
 ### Data Carpentry Workshop
 ### Organized by 
 **Location**
-**Dates**
-**Time**
+<br>**Dates**
+<br>**Time**
 
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
