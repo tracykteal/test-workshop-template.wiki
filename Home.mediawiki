@@ -1,5 +1,7 @@
 Data Carpentry workshop
 
+__FORCETOC__
+
 # General Information
 
 some info
