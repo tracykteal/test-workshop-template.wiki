@@ -10,7 +10,8 @@
    1.3 [Setup Instructions](#setup]) <br>
    1.4 [Workshop Evaluation](#evaluation) 
 2. [Agenda](#agenda)
-3. [Workshop materials](#materials)
+3. [Logistics](#logistics)
+4. [Workshop materials](#materials)
 
 ## <a name="general"></a>General Information 
 
