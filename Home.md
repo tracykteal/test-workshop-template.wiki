@@ -1,6 +1,6 @@
 Data Carpentry workshop
 
-1. [General Information][general]
+1. [General Information](general)
    1.1 [Planning team][team]
    1.2 [About][about]
    1.3 [Setup Instructions][setup]
