@@ -19,6 +19,7 @@ Our curriculum includes:
 * Day 2 afternoon: Collaborative data management & publishing data
 
 The concepts, skills, and tools we teach are domain-independent, but example problem cases and datasets will be taken from organismal and evolutionary biology, biodiversity science, ecology, and environmental science.
+
 Data Carpentry's teaching is hands-on, so participants are required to bring their own laptops. (We will provide instructions on setting up the required software several days in advance) There are no pre-requisites, and we will assume no prior knowledge about the tools.
 
 ### <a name="team"></a>Planning team
