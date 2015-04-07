@@ -16,13 +16,13 @@ Data Carpentry workshop
 **Assistants:** More Folks, And More <br>
 
 ### <a name="about"></a>About
-**Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers.
-**Skill Level:** Beginner. Data Carpentry assumes no prior experience. 
-**Where:** Somewhere nice
-**Requirements:** Participants must bring a laptop with a few specific software packages installed. If you will be travelling from out of town, you will need to make your own travel arrangements.
-**Contact:** Please email <a href=mailto:lead-instructor@email.edu>lead-instructor@email.edu</a> for questions and information not covered here.
-Twitter: @datacarpentry
-Tuition for the course is free, but prior registration is required for attending. You can register here.
+**Who:** The course is aimed at graduate students, postdocs, research staff, and other researchers. 
+<br> **Skill Level:** Beginner. Data Carpentry assumes no prior experience. 
+<br> **Where:** Somewhere nice
+<br> **Requirements:** Participants must bring a laptop with a few specific software packages installed. If you will be travelling from out of town, you will need to make your own travel arrangements.
+<br> **Contact:** Please email <a href=mailto:lead-instructor@email.edu>lead-instructor@email.edu</a> for questions and information not covered here.
+<br>Twitter: @datacarpentry
+<br>Prior registration is required for attending. You can register here.
 [Registration](http://eventbrite.com)
 
 ### <a name="setup"></a>Setup and Software Installation
